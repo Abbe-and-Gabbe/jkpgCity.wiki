@@ -28,7 +28,7 @@ Future planning says that the pool should be created on a higher level, so that 
 
 #### getAllStores
 
-Returns all stores in the following configuration
+Returns all stores with async in the following configuration
 
 ```json
 [
