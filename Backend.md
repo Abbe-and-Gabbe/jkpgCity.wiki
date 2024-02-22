@@ -1,6 +1,6 @@
 # Setup
 
-# Classes
+# Models
 
 ## StoreModel
 
@@ -26,7 +26,7 @@ Future planning says that the pool should be created on a higher level, so that 
 
 ### Functions
 
-#### getAllStores
+#### `getAllStores()`
 
 Returns all stores with async in the following configuration
 
